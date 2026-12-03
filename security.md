@@ -199,6 +199,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Project Zomboid · Updated 2026-12-01 · Shared under the MIT License*
+*Project Zomboid · Updated 2026-12-03 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-01 -->
+<!-- last reviewed 2026-12-03 -->
